@@ -14,4 +14,5 @@ int check_prime(int n, int i);
 int length(char *s);
 int check(char *s, int start, int end);
 int is_palindrome(char *s);
+int wildcmp(char *s1, char *s2);
 #endif
